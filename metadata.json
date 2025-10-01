@@ -1,0 +1,5 @@
+{
+  "name": "Central de Mando",
+  "description": "Una aplicación para gestionar el rendimiento de agentes. Recluta nuevos agentes, calcula sus ganancias y bonificaciones diarias basadas en objetivos de misión, y proporciona informes de progreso semanales.",
+  "requestFramePermissions": []
+}
